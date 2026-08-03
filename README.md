@@ -4,6 +4,7 @@
 - 🌱 I’m currently learning **DevOps, Backend, Networking**
 
 <h3 align="left">Connect with me:</h3>
+- rodmjass05@googlemail.com
 <p align="left">
 </p>
 
