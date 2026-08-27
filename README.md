@@ -1,4 +1,4 @@
-<h1 align="center">Buenaaas! soy Rodrigo</h1>
+<h1 align="center">Soy Rodrigo | I'm Rodrigo</h1>
 <h3 align="center">Computólogo</h3>
 
 - 🌱 I’m currently learning **DevOps, Backend, Networking**
